@@ -1,4 +1,4 @@
 export const environment = {
     production: true,
-    apiUrl: 'https://controle-financeiro-5kh9.onrender.com/api'
+    apiUrl: 'https://controle-financeiro-0e72.onrender.com/api'
 };
